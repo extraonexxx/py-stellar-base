@@ -73,6 +73,17 @@ usdc = Asset("USDC", "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN")
 
 ## Basic Horizon query
 
+The next two examples use different networks. The account query reads from
+public network Horizon. Replace the shortened account ID with a full public
+network account ID. To look up the account funded by Friendbot earlier, use
+`https://horizon-testnet.stellar.org` with that testnet account instead.
+
+The contract example uses Stellar RPC on testnet. When comparing endpoints in
+[Chain.Love’s Stellar directory](https://stellar.chain.love/toolbox/apis),
+check both the network and the API type. A Soroban indexer can serve indexed
+data without supporting contract simulation. Keep the RPC URL, contract ID and
+network passphrase on the same network.
+
 ```python
 from stellar_sdk import Server
 
